@@ -29,34 +29,6 @@
 
 ### 安装和启动
 
-#### Linux/macOS 环境
-
-```bash
-# 1. 克隆项目
-git clone <repository_url>
-cd super_biz_agent_py
-
-# 2. 安装依赖（推荐使用 uv）
-# 方式 1: 使用 uv（推荐，更快）
-pip install uv
-uv venv
-source .venv/bin/activate
-uv pip install -e .
-
-# 方式 2: 使用 pip
-pip install -e .
-
-# 3. 编辑配置文件
-# 首次使用需要编辑 .env 文件，填入你的 DASHSCOPE_API_KEY
-vim .env  # 或使用其他编辑器
-
-# 4. 一键初始化（启动 Docker + 服务 + 上传文档）
-make init
-
-# 5. 一键启动
-make start
-```
-
 #### Windows 环境（PowerShell/CMD）
 
 如果Windows 不支持 `make` 命令，可以手动执行以下步骤以启动服务：
